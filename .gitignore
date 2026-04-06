@@ -1,0 +1,13 @@
+data/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+logs/
+DataWarehouse/
+.venv/
+node_modules/
+*.log
+*.txt
+!mytree.txt
+!README*.md

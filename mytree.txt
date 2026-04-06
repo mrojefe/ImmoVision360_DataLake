@@ -1,0 +1,20 @@
+x.
+├── README.md
+├── data
+│   └── raw
+│       ├── images
+│       ├── tabular
+│       │   ├── listings.csv
+│       │   └── reviews.csv
+│       └── texts
+├── main.py
+├── mytree.txt
+├── pyproject.toml
+├── scripts
+│   ├──  03_sanity_check.py
+│   ├── 00_data.ipynb
+│   ├── 01_ingestion_images.py
+│   └── 02_ingestion_textes.py
+└── uv.lock
+
+7 directories, 11 files
